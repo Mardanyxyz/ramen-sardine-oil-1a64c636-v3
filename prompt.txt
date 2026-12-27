@@ -1,0 +1,15 @@
+BUILD-ONLY make.fun v3 fix, last slot entries 2/3, do not submit or bundle; parent monitor will DB-bundle and submit.
+Slug u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636, prize $2 paid 10, deadline 2026-12-28T15:50Z.
+Fee gate FREE both sources. R1 140/2211=14.0x, R2 314/2692=31.4x paid zone. Paid percentile about 0.31 percent. Target paid zone.
+Avoid v1 yolk-tempered tare shoyu and v2 ginger-kombu chicken/miso with frozen lemon grated over steam; change mechanism entirely.
+Fetch judge brief first, then requirements and leaderboard; verify acceptingSubmissions and opensAt.
+Gate program/v1: /output/entry.txt UTF-8 1-200 chars, single sentence one-line ramen recipe with broth, noodles, seasoning, toppings, trick.
+Quality v3: at least 6 candidates scored 0-2 per judge criterion in order, winner at least 90 percent max or draft more, second opinion mandatory.
+Avoid chili-oil bloom, torched corn miso, frozen tare cube, torch garlic/chashu, off-heat miso, sake-kasu yuzu-kosho, charred-onion mushroom, mayo tonkotsu, tantanmen soy milk, frozen lemon, yolk tare.
+Cookable as written with broth built, noodle time, seasoning amounts, toppings, memorable trick in final clause; no vague slogans.
+Fresh entry and kit dirs, kit init, entry files only via write/edit tools, never heredoc.
+If repo_url required, new public GitHub repo with About, homepage bounty URL, topics including makefun, README badges and bounty link before submit, push and verify.
+Write, run, verify chars and gate, real edit revision, run again, git commit.
+Manifest and entry-preflight GO required before parent submit.
+Build log with criteria, percentile, distances, titles avoided, candidates and scores, second opinion, mechanism difference, final line, title, commit, repo, preflight.
+Never print API key, keypair, or claim code. Never ask go-ahead.
